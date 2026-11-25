@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 20-11-2026
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,37 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+1. Open Autodesk Fusion 360, create a new design, and save it as EX 3.2.
+2. Click Create Sketch and select the XY plane.
+3. Draw an arched cross-section centred on the origin. Set the outside semicircle to 220 mm diameter.
+4. Draw the inner sides and top line to form the opening. Set its width to 120 mm, then close the profile along the bottom axis.
+<img width="1920" height="1080" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/13d0b610-ec1c-4c05-9a49-a9732f989858" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+5. Click Finish Sketch. Select the arch-shaped profile and choose Extrude.
+6. Set the extrusion to Symmetric, with a distance of 75 mm on each side (150 mm total). Choose New Body and click OK.
+<img width="1920" height="1080" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/953a3af9-b9c1-49e3-88d6-7ca3a48e04ce" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+7. Select the curved top face and start a sketch. Draw a circle near the centre of the arch.
+8. Finish the sketch, select the circle, and choose Extrude with Cut. Set the depth to 120 mm and confirm.
+9. Select a flat end face and start a sketch. Draw a rounded tab outline attached to the end, with an outer diameter of 120 mm and a centred 40 mm hole.
+10. Finish the sketch, select the tab profile around the hole, and extrude it 30 mm as a New Body.
+<img width="1920" height="1080" alt="Screenshot (72)" src="https://github.com/user-attachments/assets/795baaad-9957-4924-9e5d-8836c2e05871" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+11. Create a matching tab on the opposite end using the same dimensions.
+12. Check that both tabs and their holes are visible, and that the small hole on the curved top is open.
+13. Change to an isometric view and use Fit to Frame to show the full model.
+14. If a drawing sheet is required, choose Design > Drawing > From Design. Place an isometric view and add the main dimensions.
+15. Save the design and drawing, then compare the finished model with the output image.
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+<img width="1920" height="1080" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/2efb2a31-bd0f-4252-af5d-418eea4db537" />
+
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (71)" src="https://github.com/user-attachments/assets/06b06712-bebd-4681-9f13-1bc45868f11b" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
