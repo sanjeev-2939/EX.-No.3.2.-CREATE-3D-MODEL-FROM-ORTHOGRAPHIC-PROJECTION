@@ -39,7 +39,7 @@ PROCEDURE
 
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (71)" src="https://github.com/user-attachments/assets/06b06712-bebd-4681-9f13-1bc45868f11b" />
+<img width="1920" height="1080" alt="Screenshot (96)" src="https://github.com/user-attachments/assets/878cf962-859e-4b1d-a7f2-bc45e8d405bb" />
 
 
 ## RESULT:
